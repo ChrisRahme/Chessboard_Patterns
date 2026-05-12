@@ -1,4 +1,4 @@
-# Chessboard Patterns
+# Amazing Chessboard Patterns
 
 An interactive web app that visualizes spiral placement of fairy-chess leaper pieces.
 
@@ -70,7 +70,3 @@ npm run preview  # serve the built output
 ```
 
 The stack is Vue 3 + TypeScript + Vite + Tailwind v4.
-
-## Deployment
-
-Pushes to `main` are deployed to GitHub Pages via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). The Vite `base` is set to `./` so the built output works regardless of the subpath it is served from.
