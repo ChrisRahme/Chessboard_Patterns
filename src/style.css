@@ -1,0 +1,107 @@
+@import 'tailwindcss';
+
+html,
+body,
+#app {
+	min-height: 100vh;
+}
+
+body {
+	background: #09090b;
+	color: #f4f4f5;
+	font-family:
+		ui-sans-serif,
+		system-ui,
+		-apple-system,
+		'Segoe UI',
+		Roboto,
+		'Helvetica Neue',
+		Arial,
+		'Apple Color Emoji',
+		'Segoe UI Emoji',
+		sans-serif;
+}
+
+button:not(:disabled),
+a,
+label[for],
+summary,
+select:not(:disabled),
+input[type='color']:not(:disabled),
+input[type='checkbox']:not(:disabled),
+input[type='radio']:not(:disabled),
+input[type='submit']:not(:disabled),
+input[type='reset']:not(:disabled),
+input[type='button']:not(:disabled),
+input[type='file']:not(:disabled) {
+	cursor: pointer;
+}
+
+input[type='range']:not(:disabled) {
+	cursor: ew-resize;
+}
+
+button:disabled,
+input:disabled,
+select:disabled {
+	cursor: not-allowed;
+}
+
+input[type='range']::-webkit-slider-thumb {
+	cursor: grab;
+}
+input[type='range']:active::-webkit-slider-thumb {
+	cursor: grabbing;
+}
+input[type='range']::-moz-range-thumb {
+	cursor: grab;
+}
+input[type='range']:active::-moz-range-thumb {
+	cursor: grabbing;
+}
+
+.fade-enter-active,
+.fade-leave-active {
+	transition:
+		opacity 180ms ease,
+		transform 180ms ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+	opacity: 0;
+	transform: translateY(4px);
+}
+
+input[type='color'] {
+	-webkit-appearance: none;
+	appearance: none;
+	padding: 0;
+	background: transparent;
+	overflow: hidden;
+}
+input[type='color']::-webkit-color-swatch-wrapper {
+	padding: 0;
+	border: none;
+}
+input[type='color']::-webkit-color-swatch {
+	border: none;
+	border-radius: inherit;
+}
+input[type='color']::-moz-color-swatch {
+	border: none;
+	border-radius: inherit;
+}
+
+select {
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+	background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%23a1a1aa'><path fill-rule='evenodd' d='M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z' clip-rule='evenodd'/></svg>");
+	background-repeat: no-repeat;
+	background-position: right 0.5rem center;
+	background-size: 0.875rem 0.875rem;
+	padding-right: 1.875rem;
+}
+select::-ms-expand {
+	display: none;
+}
